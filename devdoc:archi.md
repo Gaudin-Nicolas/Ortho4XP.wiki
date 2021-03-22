@@ -14,7 +14,7 @@ Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif
 
 Tout nouveau développement devra donc être réalisé dans l'architecture cible tout en maintenant la compatibilité avec l'existant.
 
-Par convention, le répertoire de travail de l'architecture cible devra être le répertoire principal utilisé par l'ancienne base de code. Cela aura comme effet de bord que la génération finale d'une tuile par la nouvelle architecture la rendra invisible depuis l'interface existante.
+Par convention, le répertoire de travail de l'architecture cible devra être le répertoire principal utilisé par l'ancienne base de code. Cependant l'architecture cible permettra de distinguer le répertoire de travail (dont le support physique sera rapide) du répertoire d'archive (support physique éventuellement lent). Cela aura comme effet de bord que la génération finale d'une tuile par la nouvelle architecture la rendra invisible depuis l'interface existante.
 
 ## Architecture cible
 
