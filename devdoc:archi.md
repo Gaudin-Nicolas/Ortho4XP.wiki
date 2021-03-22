@@ -10,7 +10,7 @@ Son objectif global se prête bien à une approche modulaire.
 
 Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif inatteignable, la base de code existante sera conservée, et éventuellement maintenue si la charge de travail reste raisonnable (au moins sous Linux et dans mes cas d'usage, pour le reste tout dépendra des contributions externes).
 
-Tout nouveaux développement devra être réalisé dans l'architecture cible en maintenant la compatibilité avec l'existant.
+Tout nouveau développement devra être réalisé dans l'architecture cible en maintenant la compatibilité avec l'existant.
 
 Par convention, le répertoire de travail de l'architecture cible devra être le répertoire principal utilisé par l'ancienne base de code. Cela aura comme effet de bord que la génération finale d'une tuile par la nouvelle architecture la rendra invisible depuis l'interface.
 
