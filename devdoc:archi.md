@@ -10,7 +10,7 @@ Son objectif global se prête bien à une approche modulaire.
 
 Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif inatteignable, la base de code existante sera conservée, et éventuellement maintenue si la charge de travail reste raisonnable.
 
-À l'heure actuelle le dépôt est personnel et mon travail se concentra sur mon cas d'usage propre: sous Linux et essentiellement en ligne de commande. Pour le reste tout dépendra des contributions externes et l'approche modulaire devrait avoir pour effet collatéral de mieux se préter à l'intégration de nouveaux traitements.
+À l'heure actuelle le dépôt est personnel et mon travail se concentra sur mon cas d'usage propre : sous Linux et essentiellement en ligne de commande. Pour le reste tout dépendra des contributions externes et l'approche modulaire devrait avoir pour effet collatéral de mieux se préter à l'intégration de nouveaux traitements.
 
 Tout nouveau développement devra donc être réalisé dans l'architecture cible tout en maintenant la compatibilité avec l'existant.
 
@@ -18,7 +18,7 @@ Par convention, le répertoire de travail de l'architecture cible devra être le
 
 ## Architecture cible
 
-Deux principes doivent être mis en œuvre:
+Deux principes doivent être mis en œuvre :
 * Modularité  
 Un module est un traitement spécifique sur une tuile passée en paramètre (assimilée à son répertoire). Il postule la présence de Path (chemins d'accès) dans le répertoire de la tuile, que sont les Requires de module, et produit d'autres Path en résultat que sont les Provides du module.
 * Autonomie  
