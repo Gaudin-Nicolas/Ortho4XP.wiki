@@ -18,6 +18,10 @@ Contient les métadonnées de la tuile:
 
 Les fichiers .asc tels que fournis par l'[IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org), couvrant au moins la tuile.
 
+### DEM-gdal/*.tif
+
+Des fichiers Geotiff valides dont la couverture sur la tuile n'est pas garantie.
+
 ### DEM-geo.tif
 
-Un fichier Geotif valide et couvrant exactement la tuile. Le système géographique doit être "EPSG:4326".
+Un fichier Geotiff dans le système géographique doit être "EPSG:4326" couvrant exactement la tuile.
