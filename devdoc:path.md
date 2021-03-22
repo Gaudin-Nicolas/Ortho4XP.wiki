@@ -6,7 +6,7 @@
 
 En principe, seul le module init.py dispose ce Path dans son Provides et tous les modules devraient le positionner dans leurs Requires.
 
-Le dump d'un dictionnaire python contenant les métadonnées de la tuile:
+Un dictionnaire python contenant les métadonnées de la tuile:
 * latitude _int_
 * longitude _int_
 
