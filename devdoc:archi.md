@@ -2,7 +2,7 @@
 
 ## Motivation
 
-Ortho4XP est un projet amateur qui a été écrit pour remplir un objectif précis, puis amendé pour de nouvelles fonctionnalités, sans vision architecturale globale. Il est difficilement maintenable et les améliorations ne sont pas des plus aisée.
+Ortho4XP est un projet amateur qui a été écrit pour remplir un objectif précis, puis amendé pour de nouvelles fonctionnalités, sans vision architecturale globale. Il est difficilement maintenable et les améliorations ne sont pas des plus aisées.
 
 Son objectif global se prête bien à une approche modulaire.
 
