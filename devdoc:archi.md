@@ -10,9 +10,9 @@ Son objectif global se prête bien à une approche modulaire.
 
 Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif inatteignable, la base de code existante sera conservée, et éventuellement maintenue si la charge de travail reste raisonnable.
 
-À l'heure actuelle le dépôt est personnel et mon travail se concentra sur mon cas d'usage propre: sous Linux et essentiellement en ligne de commande. Pour le reste tout dépendra des contributions externes et c'est l'objectif secondaire de l'approche modulaire que de permettre un accès plus aisé à l'intégration d'un nouveau traitement.
+À l'heure actuelle le dépôt est personnel et mon travail se concentra sur mon cas d'usage propre: sous Linux et essentiellement en ligne de commande. Pour le reste tout dépendra des contributions externes et l'approche modulaire devrait avoir pour effet collatéral de mieux se préter à l'intégration de nouveaux traitements.
 
-Tout nouveau développement devra être réalisé dans l'architecture cible en maintenant la compatibilité avec l'existant.
+Tout nouveau développement devra donc être réalisé dans l'architecture cible tout en maintenant la compatibilité avec l'existant.
 
 Par convention, le répertoire de travail de l'architecture cible devra être le répertoire principal utilisé par l'ancienne base de code. Cela aura comme effet de bord que la génération finale d'une tuile par la nouvelle architecture la rendra invisible depuis l'interface existante.
 
@@ -20,9 +20,9 @@ Par convention, le répertoire de travail de l'architecture cible devra être le
 
 Deux principes doivent être mis en œuvre:
 * Modularité  
-Un module est un traitement spécifique sur une tuile passée en paramètre. Il postule la présence de Path dans le dossier de la tuile, que sont les Requires, et produit d'autres Path en résultat que sont les Provides du module.
+Un module est un traitement spécifique sur une tuile passée en paramètre (assimilée à son répertoire). Il postule la présence de Path (chemins d'accès) dans le répertoire de la tuile, que sont les Requires de module, et produit d'autres Path en résultat que sont les Provides du module.
 * Autonomie  
-Tout fichier .py dans le répertoire modules/ doit être exécutable et fournir une fonction main qui prend les arguments à l'image de l'exécutable. Cette fonction retourne 0 en cas de succès du traitement.
+Les fichiers .py dans le répertoire modules/ doivent être exécutable et fournir une fonction main qui prend les arguments à l'image de l'exécutable. Cette fonction retourne 0 en cas de succès du traitement. Le common.py, seul non exécutable, regroupe l'outillage du développeur du module.
 
 C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs Path nécessaires aux modules qui lui succèdent dans les traitements.
 
