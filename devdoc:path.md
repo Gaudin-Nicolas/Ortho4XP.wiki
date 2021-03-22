@@ -20,4 +20,4 @@ Les fichiers .asc tels que fournis par [l'IGN](https://geoservices.ign.fr/docume
 
 ### DEM-geo.tif
 
-Un fichier Geotif valide et couvrant exactement la tuile.
+Un fichier Geotif valide et couvrant exactement la tuile. Le système géographique doit être "EPSG:4326".
