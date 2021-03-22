@@ -20,7 +20,7 @@ Par convention, le répertoire de travail de l'architecture cible devra être le
 
 Deux principes doivent être mis en œuvre:
 * Modularité
-> Un module est un traitement spécifique sur une tuile passée en paramètre. Il postule la présence de `Path` dans le dossiers de tuiles, que sont les `Requires`, et produit d'autres `Path` en résultat que sont les `Provides` du module.
+> Un module est un traitement spécifique sur une tuile passée en paramètre. Il postule la présence de `Path` dans le dossier de la tuile, que sont les `Requires`, et produit d'autres `Path` en résultat que sont les `Provides` du module.
 * Autonomie
 > Tout fichier `.py` dans le répertoire `modules/` doit être exécutable et fournir une fonction `main` qui prend les arguments à l'image de l'exécutable. Cette fonction retourne `0` en cas de succès du traitement.
 
