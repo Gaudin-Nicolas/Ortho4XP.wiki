@@ -4,7 +4,7 @@
 
 ### tile.pydp
 
-En principe, seul le module `init.py` dispose ce `Path` dans son `Provides` et tous les modules devraient le positionner dans leurs `Requires`.
+En principe, seul le module init.py dispose ce Path dans son Provides et tous les modules devraient le positionner dans leurs Requires.
 
 Le dump d'un dictionnaire python contenant les métadonnées de la tuile:
 * latitude _int_
@@ -16,7 +16,7 @@ Le répertoire dans lequel est contenu le fichier, c'est le répertoire de trava
 
 ### DEM-gdal/*.asc
 
-Les fichiers `asc` tels que fournit par [l'IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org), couvrant au moins la tuile.
+Les fichiers .asc tels que fournis par [l'IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org), couvrant au moins la tuile.
 
 ### DEM-geo.tif
 
