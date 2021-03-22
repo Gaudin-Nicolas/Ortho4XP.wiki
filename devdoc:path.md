@@ -9,8 +9,6 @@ En principe, seul le module init.py dispose ce Path dans son Provides et tous le
 Le dump d'un dictionnaire python contenant les métadonnées de la tuile:
 * latitude _int_
 * longitude _int_
-* work _path_  
-Le dirname du fichier, c'est le répertoire de travail de la tuile.
 
 ## Data elevation model
 
