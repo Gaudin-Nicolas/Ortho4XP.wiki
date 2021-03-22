@@ -22,4 +22,4 @@ Deux principes doivent être mis en œuvre:
 * Autonomie
 > Tout fichier `.py` dans le répertoire `modules/` doit être exécutable et fournir une fonction `main` qui prend les arguments à l'image de l'exécutable. Cette fonction retourne `0` en cas de succès du traitement.
 
-C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs `Path` nécessaires aux modules qui lui succède dans les traitements.
+C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs `Path` nécessaires aux modules qui lui succèdent dans les traitements.
