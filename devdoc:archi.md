@@ -8,7 +8,9 @@ Son objectif global se prête bien à une approche modulaire.
 
 ## Progressivité
 
-Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif inatteignable, la base de code existante sera conservée, et éventuellement maintenue si la charge de travail reste raisonnable (au moins sous Linux et dans mes cas d'usage, pour le reste tout dépendra des contributions externes).
+Ce document décrit l'architecture cible. Pour ne pas se lancer dans un objectif inatteignable, la base de code existante sera conservée, et éventuellement maintenue si la charge de travail reste raisonnable.
+
+À l'heure actuelle le dépôt est personnel et mon travail se concentra sur mon cas d'usage propre: sous Linux et essentiellement en ligne de commande. Pour le reste tout dépendra des contributions externes et c'est l'objectif secondaire de l'approche modulaire que de permettre un accès plus aisé à l'intégration d'un nouveau traitement.
 
 Tout nouveau développement devra être réalisé dans l'architecture cible en maintenant la compatibilité avec l'existant.
 
@@ -23,3 +25,5 @@ Deux principes doivent être mis en œuvre:
 > Tout fichier `.py` dans le répertoire `modules/` doit être exécutable et fournir une fonction `main` qui prend les arguments à l'image de l'exécutable. Cette fonction retourne `0` en cas de succès du traitement.
 
 C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs `Path` nécessaires aux modules qui lui succèdent dans les traitements.
+
+Dans l'attente d'une documentation complète sur l'écriture d'un module, s'inspirer de l'existant, et consulter la page de la liste des [[devdoc:path|`Path`]]
