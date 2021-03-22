@@ -10,7 +10,7 @@ Le dump d'un dictionnaire python contenant les métadonnées de la tuile:
 * latitude _int_
 * longitude _int_
 * work _path_  
-Le répertoire dans lequel est contenu le fichier, c'est le répertoire de travail de la tuile.
+Le dirname du fichier, c'est le répertoire de travail de la tuile.
 
 ## Data elevation model
 
