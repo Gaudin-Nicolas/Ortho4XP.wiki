@@ -1,5 +1,7 @@
 # Liste des Path exploitables
 
+Une tuile est un chemin d'accès à la discretion de l'utilisateur. Les path sont des chemins d'accès relativement à la tuile.
+
 ## Métadonnées
 
 ### Tile.json
