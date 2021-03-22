@@ -6,9 +6,9 @@ Une tuile est un chemin d'accès à la discretion de l'utilisateur. Les path son
 
 ### Tile.json
 
-En principe, seul le module init.py dispose ce Path dans son Provides et tous les modules devraient le positionner dans leurs Requires.
+En principe, seul le module init.py dispose ce Path dans son Provides et tous les modules devraient le positionner dans leurs Requires. Le chargement est automatique lorsque le développeur d'un module instancie un objet de la classe Tile.
 
-Un dictionnaire python contenant les métadonnées de la tuile:
+Contient les métadonnées de la tuile:
 * latitude _int_
 * longitude _int_
 
