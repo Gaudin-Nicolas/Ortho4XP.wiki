@@ -19,11 +19,11 @@ Par convention, le répertoire de travail de l'architecture cible devra être le
 ## Architecture cible
 
 Deux principes doivent être mis en œuvre:
-* Modularité
-> Un module est un traitement spécifique sur une tuile passée en paramètre. Il postule la présence de `Path` dans le dossier de la tuile, que sont les `Requires`, et produit d'autres `Path` en résultat que sont les `Provides` du module.
-* Autonomie
-> Tout fichier `.py` dans le répertoire `modules/` doit être exécutable et fournir une fonction `main` qui prend les arguments à l'image de l'exécutable. Cette fonction retourne `0` en cas de succès du traitement.
+* Modularité  
+Un module est un traitement spécifique sur une tuile passée en paramètre. Il postule la présence de Path dans le dossier de la tuile, que sont les Requires, et produit d'autres Path en résultat que sont les Provides du module.
+* Autonomie  
+Tout fichier .py dans le répertoire modules/ doit être exécutable et fournir une fonction main qui prend les arguments à l'image de l'exécutable. Cette fonction retourne 0 en cas de succès du traitement.
 
-C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs `Path` nécessaires aux modules qui lui succèdent dans les traitements.
+C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs Path nécessaires aux modules qui lui succèdent dans les traitements.
 
-Dans l'attente d'une documentation complète sur l'écriture d'un module on pourra utilement s'inspirer de l'existant. Tout nouveau module devra utiliser un `Path` présent sur la liste [[Path|devdoc:path]]; cette liste est centralisée et toute modification dessus doit faire l'objet d'une demande spécifique.
+Dans l'attente d'une documentation complète sur l'écriture d'un module on pourra utilement s'inspirer de l'existant. Tout nouveau module devra utiliser un Path présent sur la liste [[Path|devdoc:path]]; cette liste est centralisée et toute modification dessus doit faire l'objet d'une demande spécifique.
