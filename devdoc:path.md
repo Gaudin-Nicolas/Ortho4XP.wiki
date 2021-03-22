@@ -16,7 +16,7 @@ Contient les métadonnées de la tuile:
 
 ### DEM-gdal/*.asc
 
-Les fichiers .asc tels que fournis par [l'IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org), couvrant au moins la tuile.
+Les fichiers .asc tels que fournis par l'[IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org), couvrant au moins la tuile.
 
 ### DEM-geo.tif
 
