@@ -2,7 +2,7 @@
 
 ## Métadonnées
 
-### tile.json
+### Tile.json
 
 En principe, seul le module init.py dispose ce Path dans son Provides et tous les modules devraient le positionner dans leurs Requires.
 
