@@ -26,4 +26,4 @@ Deux principes doivent être mis en œuvre:
 
 C'est donc l'exécution d'une série de modules qui permettra d'aboutir à la production de la tuile finale, exploitable directement par X-Plane. Chaque module fournit un ou plusieurs `Path` nécessaires aux modules qui lui succèdent dans les traitements.
 
-Dans l'attente d'une documentation complète sur l'écriture d'un module on pourra utilement s'inspirer de l'existant. Tout nouveau module devra utiliser un `Path` déjà présent sur la liste [[`Path`|devdoc:path]]; cette liste est centralisée et toute modification dessus doit faire l'objet d'une demande spécifique.
+Dans l'attente d'une documentation complète sur l'écriture d'un module on pourra utilement s'inspirer de l'existant. Tout nouveau module devra utiliser un `Path` déjà présent sur la liste [[Path|devdoc:path]]; cette liste est centralisée et toute modification dessus doit faire l'objet d'une demande spécifique.
