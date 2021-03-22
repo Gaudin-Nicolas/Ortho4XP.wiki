@@ -16,7 +16,7 @@ Le répertoire dans lequel est contenu le fichier, c'est le répertoire de trava
 
 ### DEM-gdal/*.asc
 
-Les fichiers `asc` tels que fournit par [l'IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima.
+Les fichiers `asc` tels que fournit par [l'IGN](https://geoservices.ign.fr/documentation/diffusion/telechargement-donnees-libres.html#les-modeles-num%C3%A9riques-3d) à minima, exploitable par [Gdal](https://gdal.org).
 
 ### DEM-geo.tif
 
